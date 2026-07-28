@@ -1,6 +1,6 @@
 # 🧠 Mental & Behavioral Health Providers Analytics
 
-An end-to-end automated analytics pipeline that transforms raw Mental & Behavioral Health provider data into actionable healthcare insights using Python, SQLite, and Power BI.
+An end-to-end automated analytics pipeline that transforms raw Mental & Behavioral Health provider data into actionable healthcare insights using Python, SQLite, and PowerBI.
 
 ## 🎯 Project Objective
 
