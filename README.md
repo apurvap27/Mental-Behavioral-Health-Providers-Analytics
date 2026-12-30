@@ -42,7 +42,6 @@ Together, the two pages move from **organizational performance → patient risk 
 
 ## 💡 Key Insights
 
-* Approximately **32.73%** of patients are classified as High Risk.
 * Therapy Completion Rate stands at **24.6%**, highlighting opportunities to improve patient retention.
 * Attendance across most programs remains between **45–50%**, indicating moderate patient engagement.
 * Active cases represent the largest share of total patient records.
